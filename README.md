@@ -10,7 +10,7 @@
 
 | ไฟล์ | คำอธิบาย |
 |---|---|
-| [`W1-Thai-Eng.html`](https://ruangsin.github.io/Thai-English-Translation/W1-Thai-Eng.html) | W1 ไทย-Eng — เครื่องมือแก้ไขโครงการ (สัปดาห์ที่ 1) |
+| [`W1-Thai-Eng.html`](https://ruangsin.github.io/Thai-English-Translation/W1-Thai-Eng.html) | W1 ไทย-Eng — ประเภทการแปล (สัปดาห์ที่ 1) |
 
 ---
 
