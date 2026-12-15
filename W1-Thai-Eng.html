@@ -1,0 +1,280 @@
+<!doctype html><html lang="th"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Thai to English Translation • Week 01</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:950px;padding:18px;background:#f4f3ed;color:#163434;font:17px/1.7 system-ui,sans-serif}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}header{font-weight:750}nav{margin:18px 0}button,input,textarea{font:inherit;color:inherit;border:1px solid #cad6cf;background:white;padding:10px 15px;border-radius:13px}button{cursor:pointer;font-weight:600}button:hover,.active{background:#154b45;color:white}nav button{flex:auto;font-size:15px}article,section{padding:clamp(18px,4vw,36px);background:white;border-radius:22px;margin:14px 0}article{background:#103e3b;color:white;position:relative;overflow:hidden}article:after{display:none;content:'↗';position:absolute;right:-16px;top:-128px;font:320px Arial;color:#ffffff0e;pointer-events:none}h1{font-size:clamp(29px,5vw,48px);line-height:1.3;margin:14px 0}h2{margin:0 0 10px;font-size:23px}small{color:#556b65}article b{color:#cced85;letter-spacing:2px;font-size:14px}p{margin:10px 0}input,textarea{width:100%;display:block;margin:6px 0 16px;background:#fafbf8}textarea{min-height:105px}summary{cursor:pointer;font-weight:bold;color:#11665a}details,.line{padding:13px 0;border-top:1px solid #dae2dc}.good,mark{background:#dcf5af;color:#123e32}.bad{background:#ffddd0;color:#762d15}.opt{display:block;width:100%;text-align:left;margin:7px 0}footer{margin:22px 0}label{display:block;font-weight:600}#status{font-size:13px}strong{color:#a74821}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}@media print{header,nav,footer,button,#status{display:none}section{padding:0}}
+</style>
+<style>
+[hidden]{display:none!important}body{max-width:1040px}#gate{max-width:610px;margin:5vh auto}#gate article{margin:0;border-radius:22px 22px 0 0}#gate section{margin:0;border-radius:0 0 22px 22px}#gate h1{line-height:1.12}.pair,.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.stats{grid-template-columns:repeat(4,1fr)}.stats div{background:#e1efe7;padding:15px;border-radius:16px}.stats b{display:block;font-size:30px}#board section{padding:18px}.row{width:100%;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:10px;text-align:left;align-items:center;margin:8px 0;font-size:16px}.row:hover,.row.sel{background:#f0f8de;color:#173d34;border-color:#69a282}.row small{display:block}progress{width:100%;accent-color:#158261}#detail p{padding:8px;border-bottom:1px solid #ddd}#enter{width:100%}#bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}#who{margin-right:auto}#notice{color:#9b3514}select{font:inherit;padding:10px;border-radius:10px;background:white;color:inherit}#list{margin-top:15px}#gate label{margin-top:10px}@media(max-width:700px){.stats,.row{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}body{padding:12px}.row{font-size:15px}}@media print{#bar,#demo{display:none}}
+</style>
+<style>
+:root{--bg:#eef0f4;--card:#fff;--ink:#292b40;--accent:#cb4c20;--soft:#626779;--down:#cbd0db;--up:#fff;--lift:8px 10px 23px #2634511c,-7px -7px 20px var(--up);--in:inset 3px 4px 9px #2936581c,inset -3px -3px 8px var(--up)}
+:root.dark{color-scheme:dark;--bg:#202231;--card:#2c3042;--ink:#fafaff;--accent:#ff9868;--soft:#c4c9d7;--up:#32364b;--down:#171824}
+html,body{background:var(--bg);color:var(--ink)}body{transition:background .32s;color:var(--ink)}
+#demo{display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:15px;margin-bottom:14px}
+#mode{font-size:23px;line-height:1;width:46px;height:46px;flex:none;color:var(--accent)}
+section,article,#gate,.stats div{background:var(--card);box-shadow:var(--lift);border-radius:26px;color:var(--ink);margin:22px 0}
+#gate{max-width:570px;margin:2vh auto;padding:clamp(18px,4vw,38px);border-radius:36px}
+#gate article,#gate section{background:none;box-shadow:none;padding:0;text-align:center}
+#gate section{text-align:left}#gate h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.8px;line-height:1.22;margin:16px 0 8px}
+#gate h2{display:none}#gate section>p{text-align:center;line-height:1.4;margin:18px 0 0}
+h1,h2,article b,summary,strong,#who,.stats b{color:var(--accent)}small,#status{color:var(--soft)}article b{font-size:13px}
+.cap{display:grid;place-items:center;background:linear-gradient(145deg,#ff9652,#ec5726);border-radius:50%;height:82px;width:82px;margin:5px auto 18px;box-shadow:0 0 0 7px var(--card),9px 12px 23px #38334338,-6px -8px 17px var(--up)}
+.badge{display:table;margin:14px auto 0;padding:4px 16px;background:var(--bg);box-shadow:var(--in);border-radius:30px;font-size:14px;font-weight:650}
+button,input,select,textarea{border:0;border-radius:16px;color:var(--ink);background:var(--card);box-shadow:4px 5px 9px #30395920,-3px -3px 7px var(--up);transition:transform .2s,box-shadow .25s,background .25s,color .2s}
+input,textarea,select{background:var(--bg);box-shadow:var(--in);padding:14px 18px;margin-top:7px}#pin{margin-bottom:5px}
+button:hover{background:var(--card);color:var(--accent)}button:active:not(:disabled){transform:scale(.96);box-shadow:var(--in)}
+button.active,button.active:hover{background:linear-gradient(115deg,#e45f26,#c64416);color:white;box-shadow:0 6px 14px #d94e2436}
+#enter{padding:14px;font-size:18px}#notice:empty{margin:14px 0}
+.pair{grid-template-columns:1fr 1fr;position:relative;gap:0;border-radius:20px;padding:5px;background:var(--bg);box-shadow:var(--in);margin:22px 0}
+.pair:before{content:"";position:absolute;inset:5px auto 5px 5px;width:calc(50% - 5px);background:var(--card);border-radius:16px;box-shadow:4px 5px 10px #26345126;transition:transform .34s cubic-bezier(.2,.9,.3,1.12)}
+.pair.right:before{transform:translateX(100%)}.pair button{background:none;box-shadow:none;color:var(--ink);position:relative;padding:12px 3px}.pair button.active{color:var(--accent)}
+svg{vertical-align:middle}.pair svg{margin-right:6px}
+.stats div{margin:6px 0}.row.sel,.row:hover{background:var(--bg);box-shadow:var(--in);color:var(--accent)}
+progress{accent-color:#ed6d32}mark{background:#ffe1c8;color:#83370e}.good,.good:hover{background:#d6f2e2;color:#134e37}.bad,.bad:hover{background:#ffe1d8;color:#932e10}
+:focus-visible{outline:3px solid #f38945;outline-offset:3px}
+@keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pop{from{transform:scale(.85) rotate(-10deg)}to{transform:none}}
+#gate,#board,#lesson,main>article,main>section,#picker,#user,details[open] p,.opt.good,.opt.bad{animation:arrive .36s ease-out backwards}
+main>section:nth-child(2){animation-delay:.045s}main>section:nth-child(3){animation-delay:.09s}.cap{animation:pop .55s ease-out}
+@media(hover:hover){button:hover:not(:disabled){transform:translateY(-2px)}}
+@media(max-width:600px){#gate{margin:12px 0}#bar button{font-size:14px;padding:9px}#who{width:100%}.cap{width:68px;height:68px}#gate label{font-size:16px}nav button{padding:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.corpuslink{display:inline-block;background:#cb4c20;color:white;padding:10px 20px;border-radius:14px;text-decoration:none;font-weight:700} a:not(.corpuslink){color:var(--accent)}
+</style>
+<div id="demo"><small>EC46741N · EC46821N　 /　2/2569</small><button id="mode" aria-label="สลับโหมดสว่างและมืด" onclick="this.textContent=document.documentElement.classList.toggle('dark')?'☀︎':'☾'">☾</button></div>
+<div id="gate"><article><div class="cap" style="color:#30294c"><svg aria-hidden="true" width="46" height="46" viewBox="0 0 48 48" fill="currentColor"><path d="M10 24v10q14 10 28 0V24l-14 6Z"/><path d="M2 17 24 7l22 10-22 10Z"/><path stroke="#ffca79" stroke-width="3" d="M43 18v14"/></svg></div><h1>W01 · Thai to English<br>Translation</h1>เลือกคำให้ตรงบริบท<br><small>English for Communication · Year 3</small><span class="badge">Live class</span></article>
+<section><h2>เข้าสู่ห้องเรียน</h2><div class="pair"><button id="student" onclick="choose(false)"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 48 48" fill="currentColor"><path d="M10 24v10q14 10 28 0V24l-14 6Z"/><path d="M2 17 24 7l22 10-22 10Z"/><path stroke="#ffca79" stroke-width="3" d="M43 18v14"/></svg>นักศึกษา</button><button id="teacher" onclick="choose(true)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><circle cx="7" cy="16" r="5"/><path d="M11 12 21 2M16 7l4 4"/></svg>อาจารย์</button></div>
+<form onsubmit="signin();return false"><label id="picker">บัญชีนักศึกษา<select style="width:100%" id="account"><option value="">กำลังโหลดรายชื่อ…</option></select></label><label id="user" hidden>บัญชีอาจารย์<input value="teacher" readonly></label>
+<label><span id="pinLabel">รหัสนักศึกษา</span><input id="pin" type="password" autocomplete="off"></label><small id="hint"></small><p id="notice" role="alert">กำลังเชื่อมต่อ…</p><button id="enter" disabled class="active">เข้าสู่ระบบ</button></form>
+<p id="rosterCount"></p><button onclick="loadRoster()" type="button">โหลดรายชื่อใหม่</button><p><small>เลือกชื่อจากรายชื่อที่ลงทะเบียนเรียน แล้วกรอกรหัสนักศึกษาของตนเอง</small></p></section></div>
+<div id="bar" hidden><b id="who"></b><button id="preview" onclick="toggleLesson()">เปิดบทเรียน</button><button id="swap" onclick="leave(true)">สลับบทบาท</button><button onclick="leave(false)">ออกจากระบบ</button></div>
+<div id="syncbar" hidden style="margin:12px 0"><small id="syncState"></small> <button onclick="flush()">บันทึกตอนนี้</button> <button onclick="downloadWork()">สำรองคำตอบ</button></div><div id="board" hidden><article><b>TEACHER　 /　 WEEK 01</b><h1>ติดตามชั้นเรียน</h1>เลือกชื่อนักศึกษาเพื่อดูความก้าวหน้าทั้ง 6 ขั้น</article><div class="stats" id="stats"></div>
+<section><input placeholder="ค้นชื่อหรือรหัสนักศึกษา" oninput="draw()" id="find"><select id="filter" onchange="draw()"><option value="">ทุกสถานะ</option><option>กำลังเชื่อมต่อ</option><option>เริ่มแล้ว</option><option>ยังไม่เริ่ม</option><option>ครบทุกขั้น</option></select> <select id="groupFilter" onchange="draw()"><option value="">ทุกกลุ่ม</option><option>EC46741N</option><option>EC46821N</option></select> <button onclick="loadBoard()">อัปเดต</button><p id="boardStatus"></p><div id="list"></div><small>สถานะเชื่อมต่ออ้างอิงสัญญาณภายใน 90 วินาที • การกรอกครบยังไม่ได้บอกคุณภาพงานเขียน</small></section>
+<section id="detail"></section></div>
+<div id="lesson" hidden>
+<header>Thai to English Translation <small>YEAR 3　/　WEEK 01</small></header><nav></nav><main></main><footer></footer><div id=status></div></div>
+<script>
+const $=s=>document.querySelector(s),tabs=['01 · พื้นฐานการแปล','02 · กลวิธีการแปล']
+let d={}
+const methods=['Equivalence (ใช้คำเทียบเคียง)','Transliteration (ถอดเสียง/ถอดชื่อ)','Description (อธิบายความ)']
+const basicExamples=[
+['เปิดประตู','open the door','ใช้ open กับประตู'],
+['เปิดไฟ','turn on the light','ใช้ turn on กับอุปกรณ์ไฟฟ้า'],
+['เปิดบัญชี','open a bank account','เลือกคำตามบริบทของธนาคาร'],
+['กินข้าว','have a meal','สื่อถึงการกินอาหารทั่วไป'],
+['กินยา','take medicine','ใช้ take กับการรับประทานยา'],
+['ฝนตกหนัก','heavy rain / It is raining heavily.','ใช้ heavy หรือ heavily ตามโครงสร้าง'],
+['ใจเย็น','stay calm','รักษาความหมายด้านอารมณ์'],
+['ขอทางหน่อย','Excuse me, please.','ในบริบทขอเดินผ่านฝูงชน']]
+const examples=[
+[['ตลาดน้ำ','floating market','มีวลีอังกฤษที่สื่อความหมายได้'],['วันหยุดราชการ','public holiday','มีคำที่ใช้ในสถานการณ์เดียวกัน'],['บัตรประชาชน','national ID card','ใช้คำที่ผู้อ่านเข้าใจหน้าที่'],['รถไฟฟ้าใต้ดิน','subway / underground train','เลือกได้ตามกลุ่มผู้อ่าน'],['ค่าโดยสาร','fare','คำอังกฤษตรงกับความหมาย'],['โรงพยาบาล','hospital','คำที่ใช้ในภาษาอังกฤษทั่วไป']],
+[['อยุธยา','Ayutthaya','ชื่อสถานที่สำหรับแผนที่'],['เชียงใหม่','Chiang Mai','ใช้รูปสะกดที่เป็นที่รู้จัก'],['สงกรานต์','Songkran','รักษาชื่อประเพณีไทย'],['วัดอรุณ','Wat Arun','ชื่อเฉพาะสำหรับค้นหาสถานที่'],['ข้าวซอย','khao soi','คงชื่ออาหาร'],['ขนมครก','khanom krok','ถอดชื่อเมื่อต้องการให้จำหรือสั่งได้']],
+[['ปิ่นโต','a set of stackable food containers','บรรยายลักษณะ'],['กระทง','a small decorated float','อธิบายสิ่งของ'],['ขนมครก','small Thai coconut pancakes','บอกชนิดและลักษณะของอาหาร'],['ตักบาตร','offering food to Buddhist monks','บอกการกระทำ'],['การไหว้','a Thai greeting made by pressing the palms together','อธิบายท่าทาง'],['ตุ๊กตุ๊ก','a three-wheeled motor taxi','อธิบายลักษณะและหน้าที่']]
+]
+const quiz=[]
+function q(group,prompt,opts,correct,why){quiz.push({group,prompt,opts,correct,why})}
+q(0,'เปิดไฟ',['open the light','turn on the light','open the fire'],1,'turn on ใช้กับการเปิดสวิตช์ไฟ')
+q(0,'ฝนตกหนัก',['heavy rain','hard rain only','big rain'],0,'heavy rain เป็นวลีที่ใช้ทั่วไป')
+q(0,'กินยา',['eat medicine','drink a tablet','take medicine'],2,'ใช้ take medicine')
+q(0,'เขาใจเย็นแม้มีปัญหา',['He is cold-hearted.','He stays calm.','He has a cold heart.'],1,'stay calm สื่อถึงการควบคุมอารมณ์')
+q(0,'เปิดบัญชีธนาคาร',['open a bank account','turn on a bank account','start the bank'],0,'open a bank account เป็นวลีที่เหมาะสม')
+q(0,'ปิดประตู',['turn off the door','close the light','close the door'],2,'close ใช้กับประตู')
+q(0,'เขาเลิกงานห้าโมงเย็น',['He breaks work at five.','He finishes work at 5 p.m.','He quits his job at five.'],1,'เลิกงานในบริบทนี้หมายถึงสิ้นสุดงานของวัน')
+q(0,'ขอทางหน่อยครับ (ในฝูงชน)',['Excuse me, please.','Give me the road.','Please make a road.'],0,'Excuse me ใช้เพื่อขอให้คนเปิดทางในสถานการณ์นี้')
+;[
+['ค่าโดยสาร → fare',0,'มีคำอังกฤษสื่อความหมายตรงกัน'],['สงกรานต์ → Songkran',1,'คงชื่อเดิมโดยประมาณ'],['ปิ่นโต → a set of stackable food containers',2,'บอกลักษณะของสิ่งของ'],['เชียงใหม่ → Chiang Mai',1,'ใช้ชื่อสถานที่ในอักษรโรมัน'],['ตลาดน้ำ → floating market',0,'ใช้วลีอังกฤษที่สื่อแนวคิดเดียวกัน'],['ตักบาตร → offering food to Buddhist monks',2,'อธิบายการกระทำ'],['บัตรประชาชน → national ID card',0,'ใช้คำเทียบเคียงตามหน้าที่'],['ข้าวซอย → khao soi',1,'รักษาชื่ออาหาร'],['กระทง → a small decorated float',2,'บอกลักษณะด้วยคำอธิบาย']
+].forEach(x=>q(1,x[0],methods,x[1],x[2]))
+q(2,'ป้ายบอกทางบนแผนที่ ต้องคงชื่อวัดอรุณให้ค้นหาได้',['Temple at the River','Wat Arun','a Buddhist temple'],1,'ชื่อเฉพาะช่วยให้ค้นสถานที่ได้')
+q(2,'สื่อสารว่า “ค่าโดยสาร 20 บาท” บนรถโดยสาร',['Fare: 20 baht','Kha doisan: 20 baht','A payment for a journey: 20 baht'],0,'fare เป็นคำสั้นและชัดเจนสำหรับผู้โดยสาร')
+q(2,'อธิบายปิ่นโตให้ชาวต่างชาติที่ไม่เคยเห็น โดยไม่จำเป็นต้องรู้ชื่อไทย',['pinto','a lunch','a set of stackable food containers'],2,'คำอธิบายช่วยให้เห็นลักษณะของสิ่งของ')
+q(2,'เมนูอาหารต้องการให้ลูกค้าสั่งข้าวซอยได้และรู้ว่าเป็นอาหารแบบใด',['Northern food','Khao soi (Northern Thai curry noodle soup)','Khao soi'],1,'ใช้ชื่อร่วมกับคำอธิบาย')
+q(2,'ป้ายจุดขายตั๋ว “ค่าเข้าชม”',['admission fee','kha khao chom','money for looking'],0,'ใช้คำเทียบเคียงที่เหมาะกับป้าย')
+q(2,'บทความอธิบายประเพณีสงกรานต์ ใช้ชื่อและให้ข้อมูลพื้นฐาน',['Songkran only','Thai water day','Songkran, the traditional Thai New Year festival'],2,'คงชื่อและอธิบายแนวคิด')
+q(2,'เว็บไซต์โรงแรมให้ข้อมูลการเดินทางโดยรถตุ๊กตุ๊กสำหรับผู้ที่ไม่รู้จัก',['tuk-tuk (a three-wheeled motor taxi)','tuk tuk only','bus'],0,'ชื่อร่วมกับคำอธิบายช่วยให้เข้าใจและเรียกบริการได้')
+q(2,'แบบฟอร์มที่อยู่ต้องใส่ชื่อจังหวัดเชียงใหม่',['New City','a province in northern Thailand','Chiang Mai'],2,'ใช้รูปชื่อที่เป็นที่รู้จักเพื่อความถูกต้องของที่อยู่')
+q(2,'บทความอธิบายการไหว้ครั้งแรกให้ผู้อ่านต่างชาติ',['hello','wai, a Thai gesture with the palms pressed together','wai only'],1,'ชื่อและคำอธิบายช่วยให้เข้าใจท่าทาง')
+const writes=[
+['เปิดไฟก่อนเข้าห้อง','แปลเป็นประโยคสั่งงานสั้น ๆ','Turn on the light before entering the room.','Equivalence: ใช้ turn on ตามบริบทของไฟ'],
+['ค่าเข้าชม 100 บาท','เขียนข้อความบนป้ายขายตั๋ว','Admission fee: 100 baht.','Equivalence: admission fee เป็นคำที่ผู้เข้าชมเข้าใจได้'],
+['วัดอรุณ','ใส่ชื่อบนแผนที่ภาษาอังกฤษ','Wat Arun','Transliteration: คงชื่อเฉพาะที่ใช้ค้นสถานที่'],
+['ปิ่นโต','อธิบายให้คนที่ไม่เคยเห็นรู้ว่ามีลักษณะอย่างไร','A set of stackable food containers.','Description: บรรยายรูปร่างและหน้าที่'],
+['ขนมครก','เขียนชื่อและคำอธิบายสำหรับเมนูนักท่องเที่ยว','Khanom krok (small Thai coconut pancakes).','Transliteration + Description: ชื่อช่วยให้สั่งได้ ส่วนคำอธิบายช่วยให้เข้าใจ'],
+['นักท่องเที่ยวสามารถลองชิมข้าวซอยที่เชียงใหม่','เขียนประโยคสำหรับเว็บไซต์ท่องเที่ยว ผู้อ่านไม่รู้จักข้าวซอย','Visitors can try khao soi, a Northern Thai curry noodle soup, in Chiang Mai.','ใช้คำเทียบเคียงในประโยค คงชื่อสถานที่และอาหาร พร้อมอธิบายอาหาร']
+]
+const box=(title,body)=>'<section><h2>'+title+'</h2>'+body+'</section>'
+const tip=(title,body)=>'<details><summary>'+title+'</summary>'+body+'</details>'
+const examplesTable=arr=>arr.map(x=>'<div class="line"><b>'+x[0]+'</b> → <strong>'+x[1]+'</strong><small style="display:block">'+x[2]+'</small></div>').join('')
+const has=(v,k)=>!!String(v[k]||'').trim()
+const answered=(v,g)=>quiz.every((q,i)=>q.group!==g||Number.isInteger(v['q'+i]))
+const score=(v=d)=>quiz.filter((q,i)=>v['q'+i]===q.correct).length
+const count=(v=d)=>quiz.filter((q,i)=>Number.isInteger(v['q'+i])).length
+const writingCount=(v=d)=>writes.filter((w,i)=>has(v,'w'+i)&&has(v,'r'+i)).length
+function steps(v){return [!!v.intro,answered(v,0),!!v.strategy,answered(v,1),answered(v,2),writingCount(v)===writes.length]}
+function readConfirm(k){d[k]=true;setActivity(k==='intro'?'อ่านพื้นฐาน':'อ่านกลวิธี');document.getElementById(k).textContent='✓ อ่านครบแล้ว'}
+function feedback(i){let q=quiz[i],a=d['q'+i];return a==null?'':'<p class="feedback"><b>'+(a===q.correct?'✓ ถูกต้อง':'ลองทบทวน • '+q.opts[q.correct])+'</b><br>'+q.why+'</p>'}
+function options(i){let q=quiz[i],a=d['q'+i];return q.opts.map((o,j)=>'<button class="opt '+(a==null?'':j===q.correct?'good':j===a?'bad':'')+'" '+(a==null?'onclick="answer('+i+','+j+')"':'disabled')+'>'+o+'</button>').join('')+feedback(i)}
+function answer(i,j){if(d['q'+i]!=null)return;d['q'+i]=j;setActivity((['พื้นฐาน','Level 1','Level 2'][quiz[i].group])+' · ข้อ '+(i-(quiz[i].group===1?8:quiz[i].group===2?17:0)+1));$('#q'+i).innerHTML=options(i);refresh()}
+function problemGroup(g){let qs=quiz.map((q,i)=>({q,i})).filter(x=>x.q.group===g);return qs.map(({q,i},j)=>'<div class="line problem"><b>'+(j+1)+'. '+q.prompt+'</b><div id="q'+i+'">'+options(i)+'</div></div>').join('')+'<button onclick="retry('+g+')">เริ่มแบบฝึกหัดชุดนี้ใหม่</button>'}
+function retry(g){if(!confirm('ทำชุดนี้ใหม่และล้างคะแนนเดิมของชุดนี้?'))return;quiz.forEach((q,i)=>{if(q.group===g)delete d['q'+i]});save();go(d.page,false)}
+function writeItems(){return writes.map((w,i)=>'<div class="line"><b>'+(i+1)+'. '+w[0]+'</b><p><small>'+w[1]+'</small></p><label>คำแปลภาษาอังกฤษ<textarea data-key="w'+i+'" placeholder="พิมพ์คำแปลของคุณ"></textarea></label><label>เลือกวิธีใด เพราะอะไร<textarea data-key="r'+i+'" placeholder="ชื่อวิธีและเหตุผล"></textarea></label><button onclick="reveal('+i+')">ตรวจเทียบแนวคำตอบ</button><div id="reveal'+i+'">'+(d['show'+i]?modelAnswer(i):'')+'</div></div>').join('')}
+function modelAnswer(i){return '<div class="line"><b>ตัวอย่างคำแปล</b><p>'+writes[i][2]+'</p><small>'+writes[i][3]+' • ยอมรับคำแปลอื่นที่สื่อความหมายเหมาะกับโจทย์</small></div>'}
+function reveal(i){let e=$('#reveal'+i);if(!has(d,'w'+i)||!has(d,'r'+i)){e.textContent='เขียนคำแปลและเหตุผลให้ครบก่อนเปิดแนวคำตอบ';return}d['show'+i]=true;setActivity('Level 3 · ข้อ '+(i+1));e.innerHTML=modelAnswer(i)}
+function report(){return ['Thai to English Translation • Week 01',d[0]||'อาจารย์ (สาธิต)','คะแนนปรนัย '+score()+'/'+quiz.length,'ตอบแล้ว '+count()+'/'+quiz.length,'งานแปล '+writingCount()+'/'+writes.length,...quiz.map((q,i)=>q.prompt+'\nคำตอบ: '+(d['q'+i]==null?'ยังไม่ตอบ':q.opts[d['q'+i]])+'\nแนวคำตอบ: '+q.opts[q.correct]),...writes.map((w,i)=>w[0]+'\nคำแปล: '+(d['w'+i]||'ยังไม่ตอบ')+'\nเหตุผล: '+(d['r'+i]||'ยังไม่ตอบ'))].join('\n\n')}
+function refresh(){let e=$('#lessonProgress');if(e)e.textContent='ตอบ '+count()+'/'+quiz.length+' • ถูก '+score()+' • งานแปล '+writingCount()+'/'+writes.length}
+function go(p,top=true){
+ p=p===1?1:0;d.page=p;setActivity(p?'อ่านกลวิธี':'อ่านพื้นฐาน');$('nav').innerHTML=tabs.map((t,i)=>'<button class="'+(p===i?'active':'')+'" onclick="go('+i+')">'+t+'</button>').join('')
+ let hero='<article><b>WEEK 01　/　'+(p?'TRANSLATION STRATEGIES':'TRANSLATION BASICS')+'</b><h1>'+(p?'สามกลวิธีการแปล':'แปลความหมายตามบริบท')+'</h1><p>'+(p?'เลือกวิธีให้เหมาะกับคำและผู้อ่าน แล้วฝึกจากง่ายไปยาก':'ฝึกสังเกตว่าคำเดียวกันอาจใช้ภาษาอังกฤษต่างกัน')+'</p><span id="lessonProgress"></span></article>'
+ let intro=box('หลักการเบื้องต้น','<p>การแปลภาษาไทยเป็นภาษาอังกฤษต้องรักษาความหมายของข้อความ โดยเลือกคำให้เข้ากับบริบทและผู้อ่าน เช่น คำว่า “เปิด” ใช้ open กับประตู แต่ใช้ turn on กับไฟ</p>'+examplesTable(basicExamples)+'<button id="intro" onclick="readConfirm(\'intro\')">'+(d.intro?'✓ อ่านครบแล้ว':'อ่านตัวอย่างครบแล้ว')+'</button>')+box('ฝึกพื้นฐาน • เลือกคำแปลที่เหมาะสม (8 ข้อ)','<p>อ่านโจทย์ภาษาไทย แล้วเลือกคำแปลที่สื่อความหมายได้ตรงที่สุด ระบบจะเฉลยพร้อมเหตุผลทันที</p>'+problemGroup(0))
+ let strategies=box('ความแตกต่างของ 3 วิธี','<div class="line"><b>1 · Equivalence</b><p>เลือกคำหรือวลีภาษาอังกฤษที่ทำหน้าที่หรือสื่อความหมายเทียบเคียงได้</p></div><div class="line"><b>2 · Transliteration</b><p>ถอดชื่อหรือเสียงคำไทยเป็นอักษรโรมันโดยประมาณ เหมาะเมื่อจำเป็นต้องคงชื่อไทย</p></div><div class="line"><b>3 · Description</b><p>อธิบายลักษณะ หน้าที่ หรือความหมายเป็นภาษาอังกฤษ เหมาะเมื่อผู้อ่านไม่รู้จักสิ่งนั้น</p></div><p>คำเดียวกันใช้ได้หลายวิธี เช่น ขนมครก → khanom krok (ชื่อ), small Thai coconut pancakes (อธิบาย), หรือใช้ทั้งสองแบบคู่กันสำหรับเมนู</p>')+methods.map((m,i)=>box(m,examplesTable(examples[i]))).join('')+box('เลือกวิธีอย่างไร','<p>ถ้ามีคำเทียบเคียงที่ชัดเจน ใช้คำนั้น ถ้าจำเป็นต้องรักษาชื่อ ใช้การถอดเสียง ถ้าผู้อ่านยังไม่เข้าใจสิ่งนั้น ให้เพิ่มคำอธิบาย สามารถใช้วิธีร่วมกันได้</p><button id="strategy" onclick="readConfirm(\'strategy\')">'+(d.strategy?'✓ อ่านครบแล้ว':'อ่านตัวอย่างทั้งสามวิธีครบแล้ว')+'</button>')
+ $('main').innerHTML=hero+(p?strategies+box('Level 1 · Identify | แยกประเภท (9 ข้อ)','<p>ดูคำไทยและคำแปล แล้วเลือกว่าผู้แปลใช้วิธีใดเป็นหลัก</p>'+problemGroup(1))+box('Level 2 · Choose | เลือกตามสถานการณ์ (9 ข้อ)','<p>อ่านสถานการณ์และจุดประสงค์ของผู้แปล แล้วเลือกคำแปลที่เหมาะที่สุด</p>'+problemGroup(2))+box('Level 3 · Translate | ลงมือแปล (6 ข้อ)','<p>พิมพ์คำแปลภาษาอังกฤษ พร้อมเหตุผลในการเลือกวิธี จากนั้นกดตรวจเทียบแนวคำตอบ คะแนนข้อนี้ให้อาจารย์ตรวจคุณภาพ</p>'+writeItems())+box('ผลการฝึก','<p>คะแนนปรนัยรวม 26 คะแนน • งานแปล 6 ข้อแยกจากคะแนนอัตโนมัติ • ตรวจสถานะบันทึกก่อนออกจากระบบ</p><button class="active" onclick="downloadWork()">ดาวน์โหลดคำตอบ</button>'):intro)
+ document.querySelectorAll('[data-key]').forEach(e=>{e.value=d[e.dataset.key]||'';e.oninput=()=>{d[e.dataset.key]=e.value;setActivity('Level 3 · ข้อ '+(Number(e.dataset.key.slice(1))+1));refresh()}})
+ $('footer').innerHTML=p?'<button onclick="go(0)">← พื้นฐาน</button><button class="active" onclick="downloadWork()">ดาวน์โหลดคำตอบ</button>':'<small>English for Communication</small><button class="active" onclick="go(1)">ไปส่วนที่ 2 →</button>'
+ refresh();if(top)scrollTo(0,0)
+}
+function downloadWork(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',report()],{type:'text/plain;charset=utf-8'}));a.download='Translation_W1.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+// Paste your deployed Apps Script Web App URL ending in /exec here.
+const API_URL = 'https://script.google.com/a/macros/rmutsb.ac.th/s/AKfycbyJffMAO1FTkNpsdb3cwxRwVf1aWlGYTOxkDOwnD9BLhEbVCfBGoR5SyEGJbFNrVTEd/exec';
+let instructor=false,current=-1,selected=0,preview=false,token='',revision=0,roster=[],records=[],syncing=false,dirty=false,saveTimer,boardBusy=false,leaving=false,loginBusy=false,conflict=false;
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function configured(){return /^https:\/\/script\.google\.com\/(?:a\/macros\/[^/]+\/|macros\/)s\/[^/]+\/exec$/.test(API_URL.trim())}
+async function api(action,data={}){
+ if(!configured())throw Error('ยังไม่ได้ตั้งค่า API_URL ใน index.html');
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),30000);
+ try {
+  const response=await fetch(API_URL.trim(),{method:'POST',mode:'cors',redirect:'follow',credentials:'omit',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({action,...data}),signal:ctrl.signal});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const result=await response.json();
+  if(!result.ok)throw Error(result.error||'เซิร์ฟเวอร์ส่งข้อผิดพลาด');
+  return result;
+ } catch(e){if(e.name==='AbortError')throw Error('เซิร์ฟเวอร์ใช้เวลานาน กรุณาลองใหม่');if(e instanceof TypeError||e instanceof SyntaxError)throw Error('เชื่อม Apps Script ไม่สำเร็จ ตรวจ URL /exec และสิทธิ์ Anyone');throw e;}
+ finally {clearTimeout(timer)}
+}
+async function loadRoster(){
+ $('#account').innerHTML='<option value="">กำลังโหลดรายชื่อ…</option>';$('#enter').disabled=true;
+ try{
+  const out=await api('roster');roster=out.students||[];
+  $('#account').innerHTML='<option value="">เลือกชื่อของคุณ</option>'+roster.map(r=>'<option value="'+esc(r.key)+'">'+esc(r.name)+' · '+esc(r.group)+'</option>').join('');
+  $('#notice').textContent=roster.length?'':'ยังไม่มีรายชื่อ กรุณาให้อาจารย์รัน setupRoster';
+  $('#enter').disabled=!instructor&&!roster.length;
+  $('#rosterCount').textContent='รายชื่อลงทะเบียน '+roster.length+' คน';
+ }catch(e){$('#account').innerHTML='<option value="">โหลดรายชื่อไม่ได้</option>';$('#notice').textContent=e.message;$('#enter').disabled=!instructor}
+}
+function choose(t){
+ if(loginBusy)return;
+ instructor=t;$('.pair').classList.toggle('right',t);
+ $('#student').setAttribute('aria-pressed',!t);$('#teacher').setAttribute('aria-pressed',t);
+ $('#picker').hidden=t;$('#user').hidden=!t;$('#student').className=t?'':'active';$('#teacher').className=t?'active':'';
+ $('#pinLabel').textContent=t?'รหัสผ่านอาจารย์':'รหัสนักศึกษา';
+ $('#pin').value='';$('#pin').type='password';$('#pin').inputMode=t?'text':'numeric';
+ $('#pin').placeholder=t?'รหัสผ่านที่สร้างใน Google Sheets':'กรอกรหัสนักศึกษา 12 หลัก';
+ $('#hint').textContent=t?'ใช้รหัสผ่านอาจารย์ที่กำหนดไว้':'เลือกชื่อตนเอง แล้วกรอกรหัสนักศึกษาของตน';
+ $('#notice').textContent='';$('#enter').disabled=t?!configured():!roster.length;
+ if(!configured())$('#notice').textContent='ยังไม่ได้ตั้งค่า API_URL ใน index.html';
+}
+async function signin(){
+ if(loginBusy)return;
+ if(!instructor&&!$('#account').value){$('#notice').textContent='กรุณาเลือกชื่อ';return;}
+ let pin=$('#pin').value.trim();if(!pin){$('#notice').textContent='กรุณากรอกรหัส';return}
+ if(!instructor&&!/^\d{12}$/.test(pin)){$('#notice').textContent='กรอกรหัสนักศึกษา 12 หลัก';return}
+ loginBusy=true;$('#enter').disabled=true;$('#notice').textContent='กำลังตรวจสอบ…';
+ try {
+  const out=await api('login',instructor?{role:'teacher',password:pin}:{role:'student',key:$('#account').value,studentId:pin});
+  token=out.token;$('#pin').value='';$('#notice').textContent='';$('#gate').hidden=true;$('#bar').hidden=false;$('#preview').hidden=!instructor;
+  $('#swap').textContent=instructor?'เข้าสู่ฝั่งนักศึกษา':'เข้าสู่ฝั่งอาจารย์';
+  $('#syncbar').hidden=instructor;conflict=false;dirty=false;
+  if(instructor){$('#who').textContent='อาจารย์ • Week 1';$('#board').hidden=false;records=[];draw();await loadBoard()}
+  else {
+   current=0;d=out.state||{};revision=out.revision||0;d[0]=out.student.id+' '+out.student.name;
+   $('#who').textContent=d[0];$('#lesson').hidden=false;
+   go(d.page||0);await flush();
+  }
+  scrollTo(0,0)
+ }catch(e){$('#notice').textContent=e.message}
+ finally{loginBusy=false;$('#enter').disabled=false}
+}
+function setActivity(a){d.activity=a;save()}
+function statusMsg(msg){
+ const status=document.querySelector('#status');if(status)status.textContent=msg;
+ const sync=document.querySelector('#syncState');if(sync)sync.textContent=msg;
+}
+function save(){
+ if(current<0){statusMsg('โหมดสาธิตของอาจารย์ • ไม่บันทึกลงบัญชีนักศึกษา');return}
+ dirty=true;statusMsg('รอบันทึก • ครบ '+steps(d).filter(Boolean).length+' / 6 ขั้น');
+ clearTimeout(saveTimer);if(!conflict)saveTimer=setTimeout(flush,1200);
+}
+async function flush(){
+ if(current<0||!token||conflict)return false;
+ if(syncing)return false;
+ clearTimeout(saveTimer);
+ if(!dirty)return true;
+ const snapshot={...d};dirty=false;syncing=true;statusMsg('กำลังบันทึกไปยัง Google Sheets…');
+ try{
+  const out=await api('save',{token,state:snapshot,revision});
+  revision=out.revision;statusMsg('บันทึกแล้ว '+new Date().toLocaleTimeString('th-TH')+' • ครบ '+steps(d).filter(Boolean).length+'/6 ขั้น');
+  return true;
+ }catch(e){
+  dirty=true;
+  if(e.message==='REVISION_CONFLICT'){conflict=true;statusMsg('มีการบันทึกจากอีกแท็บ/เครื่อง โปรดดาวน์โหลดคำตอบก่อนออก แล้วเข้าใหม่');}
+  else if(e.message==='SESSION_EXPIRED'){conflict=true;statusMsg('เซสชันหมดอายุ โปรดดาวน์โหลดคำตอบก่อนเข้าใหม่');}
+  else statusMsg('ยังบันทึกไม่สำเร็จ • '+e.message+' • ระบบจะลองใหม่');
+  return false;
+ }finally{syncing=false;if(dirty&&!conflict&&!leaving)saveTimer=setTimeout(flush,5000)}
+}
+async function heartbeat(){
+ if(current<0||!token||syncing||leaving||conflict||document.hidden)return;
+ if(dirty){await flush();return}
+ try{await api('ping',{token})}catch(e){statusMsg('การเชื่อมต่อขาดหาย • '+e.message)}
+}
+async function leave(swap){
+ if(leaving)return;leaving=true;
+ try{
+  if(current>=0){
+   clearTimeout(saveTimer);
+   let start=Date.now();while(syncing&&Date.now()-start<31000)await new Promise(r=>setTimeout(r,100));
+   if(dirty&&!conflict)await flush();
+   if((dirty||conflict)&&!confirm('มีคำตอบที่ยังไม่ได้ยืนยันการบันทึก หากจำเป็นให้กดยกเลิกและดาวน์โหลดคำตอบก่อน ต้องการออกจากระบบหรือไม่?'))return;
+   if(token&&!conflict)try{await api('offline',{token})}catch(e){}
+  }
+  if(token)try{await api('logout',{token})}catch(e){}
+  clearTimeout(saveTimer);token='';current=-1;d={};dirty=false;conflict=false;preview=false;records=[];
+  $('#preview').textContent='เปิดบทเรียน';$('#syncbar').hidden=true;
+  for(const s of ['#lesson','#board','#bar'])$(s).hidden=true;
+  $('main').innerHTML='';$('#detail').innerHTML='';$('#list').innerHTML='';$('#gate').hidden=false;$('#find').value=$('#filter').value='';
+  choose(swap?!instructor:false);scrollTo(0,0);if(!instructor)loadRoster();
+ }finally{leaving=false}
+}
+function toggleLesson(){
+ preview=!preview;$('#lesson').hidden=!preview;$('#board').hidden=preview;$('#preview').textContent=preview?'กลับหน้าติดตาม':'เปิดบทเรียน';
+ if(preview)go(d.page||0);else loadBoard();
+}
+const criteria=['อ่านพื้นฐานการแปล','ตอบพื้นฐาน 8 ข้อ','อ่านตัวอย่างทั้ง 3 วิธี','Level 1 · จำแนก 9 ข้อ','Level 2 · เลือก 9 ข้อ','Level 3 · แปลและอธิบาย 6 ข้อ'];
+function draw(){
+ const rows=records.map((r,i)=>{
+  let v=r.state||{},done=steps(v),n=done.filter(Boolean).length,online=!!r.ping&&Date.now()-r.ping<90000;
+  return {...r,i,v,done,n,online,a:count(v),c:score(v),status:n===6?'ครบทุกขั้น':r.last?'เริ่มแล้ว':'ยังไม่เริ่ม'};
+ });
+ $('#stats').innerHTML=['นักศึกษาทั้งหมด','เชื่อมต่อ','ครบทุกขั้น','ยังไม่เริ่ม'].map((t,i)=>'<div>'+t+'<b>'+[rows.length,rows.filter(r=>r.online).length,rows.filter(r=>r.n===6).length,rows.filter(r=>!r.last).length][i]+'</b></div>').join('');
+ let f=$('#filter').value,group=$('#groupFilter').value,shown=rows.filter(r=>(r.id+' '+r.name).includes($('#find').value.trim())&&(!group||r.group===group)&&(!f||(f==='กำลังเชื่อมต่อ'?r.online:r.status===f)));
+ if(!shown.some(r=>r.i===selected)&&shown.length)selected=shown[0].i;
+ $('#list').innerHTML=shown.map(r=>'<button class="row '+(selected===r.i?'sel':'')+'" onclick="inspectRow('+r.i+')"><span>'+esc(r.name)+'<small>'+esc(r.id)+' • '+esc(r.group)+' • '+(r.online?'● เชื่อมต่อ':r.status)+'</small></span><span><small>'+esc(r.last?tabs[r.v.page||0]:'ยังไม่เริ่ม')+'</small>'+esc(r.v.activity||'–')+'</span><span>'+r.n+'/6 ขั้น<progress max="6" value="'+r.n+'"></progress></span><span>ตอบ '+r.a+'/26<small>ถูก '+r.c+' ข้อ • แปล '+writingCount(r.v)+'/6</small></span></button>').join('')||'ไม่พบรายชื่อ';
+ $('#detail').hidden=!shown.length;if(!shown.length){$('#detail').innerHTML='';return}
+ let r=rows[selected];
+ $('#detail').innerHTML='<h2>'+esc(r.name)+' • '+esc(r.id)+'</h2><p>กิจกรรมล่าสุด '+(r.last?new Date(r.last).toLocaleString('th-TH'):'–')+'</p>'+criteria.map((t,j)=>'<p>'+(r.done[j]?'✓ ครบ':'○ ยังไม่ครบ')+'　'+t+'</p>').join('')+
+ '<h2>คำตอบงานแปล</h2>'+writes.map((w,i)=>'<div class="line"><b>'+(i+1)+'. '+esc(w[0])+'</b><p style="white-space:pre-wrap">'+esc(r.v['w'+i]||'ยังไม่ตอบ')+'</p><small style="white-space:pre-wrap">เหตุผล: '+esc(r.v['r'+i]||'–')+'</small></div>').join('');
+}
+async function loadBoard(){
+ if(!instructor||!token||boardBusy||leaving)return;
+ boardBusy=true;try{
+  const t=token,out=await api('dashboard',{token:t});
+  if(token!==t)return;
+  records=out.students||[];draw();$('#boardStatus').textContent='อัปเดตล่าสุด '+new Date().toLocaleTimeString('th-TH');
+ }catch(e){$('#boardStatus').textContent='อัปเดตไม่ได้ • '+e.message}
+ finally{boardBusy=false}
+}
+function inspectRow(i){selected=i;draw();$('#detail').scrollIntoView({behavior:'smooth'})}
+window.addEventListener('beforeunload',e=>{if(current>=0&&(dirty||syncing)){e.preventDefault();e.returnValue=''}});
+setInterval(()=>{if(!$('#board').hidden)loadBoard()},15000);
+setInterval(heartbeat,25000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)heartbeat()});
+choose(false);loadRoster();
+
+</script></html>
