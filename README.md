@@ -11,6 +11,7 @@
 | ไฟล์ | คำอธิบาย |
 |---|---|
 | [`W1-Thai-Eng.html`](https://ruangsin.github.io/Thai-English-Translation/W1-Thai-Eng.html) | W1 ไทย-Eng — ประเภทการแปล (สัปดาห์ที่ 1) |
+| [`strategies/`](https://ruangsin.github.io/Thai-English-Translation/strategies/) | กลวิธีการแปล 3 แบบ (Equivalence · Transliteration · Description) + Corpus — บทเรียน แบบฝึกหัด และสไลด์ |
 
 ---
 
